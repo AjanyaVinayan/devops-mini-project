@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Control Center</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">D</div>
+            <div>
+                <h2>DevOps</h2>
+                <span>CONTROL CENTER</span>
+            </div>
+        </div>
+
+        <p class="menu-title">WORKSPACE</p>
+        <a class="menu active" href="#overview">▦ &nbsp; Overview</a>
+        <a class="menu" href="#pipeline">⇄ &nbsp; CI/CD Pipeline</a>
+        <a class="menu" href="#deployment">◈ &nbsp; Kubernetes</a>
+        <a class="menu" href="#monitoring">⌁ &nbsp; Monitoring</a>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">DA</div>
+                <div>
+                    <strong>DevOps Admin</strong>
+                    <span>Project Dashboard</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main" id="overview">
+
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Overview</span>
+                <h1>DevOps Dashboard</h1>
+                <p>Monitor your application and deployment infrastructure.</p>
+            </div>
+            <div class="top-status">
+                <span class="live-dot"></span>
+                SYSTEM MONITORING
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <span class="tag">DEVOPS MINI PROJECT</span>
+                <h2>Welcome to your Control Center.</h2>
+                <p>Track deployments, CI/CD workflows and application health from one place.</p>
+            </div>
+            <div class="welcome-icon">⌘</div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <h2>Infrastructure Overview</h2>
+                    <p>Application and platform status</p>
+                </div>
+                <span class="updated">● Live status</span>
+            </div>
+
+            <div class="cards">
+                <div class="stat-card">
+                    <div class="card-top">
+                        <span>Application</span>
+                        <span class="card-icon purple">▣</span>
+                    </div>
+                    <h2 id="app-status">Checking...</h2>
+                    <span class="card-note">Flask Web Application</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="card-top">
+                        <span>Container Platform</span>
+                        <span class="card-icon orange">⬡</span>
+                    </div>
+                    <h2>Docker</h2>
+                    <span class="card-note">Containerized application</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="card-top">
+                        <span>Orchestration</span>
+                        <span class="card-icon blue">◈</span>
+                    </div>
+                    <h2>Kubernetes</h2>
+                    <span class="card-note">Deployment platform</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="card-top">
+                        <span>Total Requests</span>
+                        <span class="card-icon green">↗</span>
+                    </div>
+                    <h2 id="request-count">Loading</h2>
+                    <span class="card-note">Application request counter</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="pipeline">
+            <div class="section-heading">
+                <div>
+                    <h2>CI/CD Pipeline</h2>
+                    <p>Automated software delivery workflow</p>
+                </div>
+                <span class="pipeline-label">WORKFLOW OVERVIEW</span>
+            </div>
+
+            <div class="pipeline">
+                <div class="pipeline-step">
+                    <div class="step-icon purple-bg">⌘</div>
+                    <strong>Code</strong>
+                    <span>GitHub</span>
+                </div>
+                <div class="connector"></div>
+                <div class="pipeline-step">
+                    <div class="step-icon blue-bg">✓</div>
+                    <strong>Test</strong>
+                    <span>GitHub Actions</span>
+                </div>
+                <div class="connector"></div>
+                <div class="pipeline-step">
+                    <div class="step-icon orange-bg">⬡</div>
+                    <strong>Build</strong>
+                    <span>Docker Image</span>
+                </div>
+                <div class="connector"></div>
+                <div class="pipeline-step">
+                    <div class="step-icon green-bg">◈</div>
+                    <strong>Deploy</strong>
+                    <span>Kubernetes</span>
+                </div>
+            </div>
+            <p class="hint">Pipeline stages represent the configured workflow. Check GitHub Actions for actual execution results.</p>
+        </section>
+
+        <div class="bottom-grid">
+
+            <section class="section panel" id="deployment">
+                <div class="section-heading">
+                    <div>
+                        <h2>Deployment Details</h2>
+                        <p>Application infrastructure</p>
+                    </div>
+                </div>
+
+                <div class="detail">
+                    <span>Application</span>
+                    <strong>DevOps Control Center</strong>
+                </div>
+                <div class="detail">
+                    <span>Framework</span>
+                    <strong>Python Flask</strong>
+                </div>
+                <div class="detail">
+                    <span>Container</span>
+                    <strong>Docker</strong>
+                </div>
+                <div class="detail">
+                    <span>Orchestration</span>
+                    <strong>Kubernetes</strong>
+                </div>
+                <div class="detail">
+                    <span>Application Port</span>
+                    <strong>5000</strong>
+                </div>
+                <div class="detail">
+                    <span>Health Check</span>
+                    <strong class="healthy" id="health-status">Checking...</strong>
+                </div>
+            </section>
+
+            <section class="section panel" id="monitoring">
+                <div class="section-heading">
+                    <div>
+                        <h2>Monitoring Services</h2>
+                        <p>Observability tools</p>
+                    </div>
+                </div>
+
+                <div class="monitor-item">
+                    <div class="monitor-icon prometheus">P</div>
+                    <div>
+                        <strong>Prometheus</strong>
+                        <span>Metrics collection</span>
+                    </div>
+                    <span class="monitor-status">Metrics</span>
+                </div>
+
+                <div class="monitor-item">
+                    <div class="monitor-icon grafana">G</div>
+                    <div>
+                        <strong>Grafana</strong>
+                        <span>Monitoring dashboard</span>
+                    </div>
+                    <span class="monitor-status">Dashboard</span>
+                </div>
+
+                <div class="monitor-item">
+                    <div class="monitor-icon docker">D</div>
+                    <div>
+                        <strong>Docker</strong>
+                        <span>Containerization</span>
+                    </div>
+                    <span class="monitor-status">Images</span>
+                </div>
+
+                <div class="monitor-item">
+                    <div class="monitor-icon kube">K</div>
+                    <div>
+                        <strong>Kubernetes</strong>
+                        <span>Container orchestration</span>
+                    </div>
+                    <span class="monitor-status">Cluster</span>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <span>DEVOPS CONTROL CENTER</span>
+            <span>Built with Flask · Docker · Kubernetes · Prometheus</span>
+        </footer>
+
+    </main>
+</div>
+
+<script>
+async function updateDashboard() {
+    try {
+        const health = await fetch('/health');
+        const data = await health.json();
+
+        document.getElementById('app-status').textContent =
+            data.status === 'healthy' ? 'Online' : 'Offline';
+
+        document.getElementById('health-status').textContent =
+            data.status.toUpperCase();
+
+        const metricsResponse = await fetch('/metrics');
+        const metricsText = await metricsResponse.text();
+
+        const match = metricsText.match(
+            /^app_requests_total\s+([0-9.eE+-]+)/m
+        );
+
+        document.getElementById('request-count').textContent =
+            match ? Number(match[1]).toLocaleString() : '0';
+
+    } catch (error) {
+        document.getElementById('app-status').textContent = 'Offline';
+        document.getElementById('health-status').textContent = 'UNAVAILABLE';
+        document.getElementById('request-count').textContent = '--';
+    }
+}
+
+updateDashboard();
+setInterval(updateDashboard, 5000);
+</script>
+
+</body>
+</html>
